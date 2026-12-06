@@ -1,0 +1,44 @@
+# Fact filter
+Raw Adaption output: 271 rows. Kept: 170. Quarantined for manual check: 101.
+
+Most common flags:
+- url:gov.in: 4
+- url:epds.telangana.gov.in: 3
+- number:14558: 3
+- url:gramawardsachivalayam.ap.gov.in: 2
+- url:aarogyasri.telangana.gov.in: 2
+- number:1800-180-1961: 2
+- number:1800-111-979: 2
+- url:wcd.nic.in: 2
+- number:1100: 2
+- url:esanjeevani.mohfw.gov.in: 2
+- number:0866-2410017: 2
+- number:14404: 2
+- number:011-23381092: 2
+- number:2026-27: 2
+- url:meeseva.telangana.gov.in: 2
+- url:cheyutha.telangana.gov.in: 2
+- url:pmay-urban.gov.in: 2
+- url:meity.gov.in: 2
+- url:joinindianarmy.nic.in: 2
+- url:cowin.gov.in: 2
+- duplicate_prompt: 2
+- url:aarogyasri.gov.in: 1
+- url:tnpds.gov.in: 1
+- number:040-23547107: 1
+- number:9930997700: 1
+- number:1064: 1
+- number:1800 116 062: 1
+- number:8750871493: 1
+- number:1075: 1
+- url:swachhbharaturban.gov.in: 1
+- url:sbm.gov.in: 1
+- url:aapadabandhu.ap.gov.in: 1
+- url:prajavani.telangana.gov.in: 1
+- url:spandana.ap.gov.in: 1
+- url:wcd.telangana.gov.in: 1
+- url:televaidyam.com: 1
+- url:myfreedoctor.in: 1
+- number:123456789012: 1
+- number:011-22901406: 1
+- number:7738299899: 1
